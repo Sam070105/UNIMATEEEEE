@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+playwright
+psycopg2-binary
+python-dotenv
+redis==5.0.1
+pydantic
+httpx
+groq
+rapidfuzz
