@@ -151,7 +151,7 @@ unimate/
 
 ## 👨‍💻 Author
 
-**Isaac**
+**Sameer and Isaac**
 
 ---
 
